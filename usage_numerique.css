@@ -1,0 +1,121 @@
+body {
+  font-family: 'Poppins', 'Segoe UI', Arial, sans-serif;
+  background: #f2f2f2;
+  margin: 0;
+  padding: 0;
+}
+
+/* TITRE */
+h1 {
+  text-align: center;
+  font-size: clamp(24px, 4vw, 50px);
+  margin: 40px 20px;
+  font-weight: 800;
+}
+
+/* SOUS TITRE */
+h2 {
+  text-align: center;
+  color: #2e7d32;
+  font-size: clamp(18px, 3vw, 32px);
+  margin-top: 30px;
+}
+
+/* FORMULAIRE */
+form {
+  width: min(90%, 700px);
+  margin: 0 auto;
+}
+
+/* LISTE DYNAMIQUE */
+#liste {
+  width: 100%;
+}
+
+/* INPUTS */
+input, select {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  border-radius: 10px;
+  border: 1px solid #333;
+  box-sizing: border-box;
+}
+
+/* CHECKBOX */
+input[type="checkbox"] {
+  width: auto;
+  transform: scale(1.2);
+}
+
+/* ========================= */
+/* ACTIONS (BOUTONS + LIENS) */
+/* ========================= */
+
+.actions {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin: 25px auto;
+  width: min(90%, 700px);
+}
+
+/* BOUTONS */
+button {
+  padding: 14px 20px;
+  border-radius: 14px;
+  border: 2px solid #18534F;
+  background: #18534F;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.25s;
+  display: inline-block;
+  font-size: 16px;
+}
+
+/* LIEN RETOUR */
+a {
+  padding: 14px 20px;
+  border-radius: 14px;
+  border: 2px solid #18534F;
+  background: transparent;
+  background:#c0392b ;
+  color: white;
+  font-weight: bold;
+  text-decoration: none;
+  display: inline-block;
+  transition: 0.25s;
+}
+
+/* HOVER */
+button:hover {
+  background: #7AA95C;
+  border-color: black;
+}
+
+a:hover {
+  background: #18534F;
+  color: white;
+}
+
+/* RESULTAT */
+#resultat {
+  text-align: center;
+  font-size: 18px;
+  margin-top: 20px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+  .actions {
+    flex-direction: column;
+  }
+
+  button, a {
+    width: 100%;
+    text-align: center;
+  }
+}

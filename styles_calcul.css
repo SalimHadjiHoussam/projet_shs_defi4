@@ -1,0 +1,49 @@
+body {
+    background-image: url("img1.jpeg");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+h1 {
+    color: white;
+    font-size: 90px;
+    font-family: 'Poppins', 'Segoe UI', Arial, sans-serif;
+    font-weight: bold;
+    text-transform: uppercase;
+    text-align: center;
+    margin-top: 80px;
+}
+
+h2 {
+    color: greenyellow;
+    font-size: 70px;
+    font-family: 'Poppins', 'Segoe UI', Arial, sans-serif;
+    font-weight: bold;
+    text-align: center;
+    margin-top: 80px;
+}
+
+#button {
+    width: 300px;
+    height: 60px;
+    background-color: #18534F;
+    border: 5px solid white;
+    border-radius: 20px;
+    margin: 50px auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#button a {
+    color: white;
+    text-decoration: none;
+    font-size: 28px;
+    font-family: 'Poppins', 'Segoe UI', Arial, sans-serif;
+}
+
+#button:hover{
+    background-color: #7AA95C;
+    border: 5px solid black;
+    transition: 0.5;
+}

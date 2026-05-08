@@ -1,0 +1,221 @@
+/* bloc principal */
+.container {
+  width: 650px;
+  margin: 40px auto;
+  border: 2px solid black;
+  background: #ddd;
+  border-radius: 10px;
+}
+
+/* menu onglets */
+.menu {
+  list-style: none;
+  display: flex;
+  margin: 0;
+  padding: 0;
+}
+
+.menu li {
+  flex: 1;
+}
+
+.menu li a {
+  display: block;
+  padding: 15px;
+  text-align: center;
+  text-decoration: none;
+  color: black;
+  background: #eee;
+  border: 1px solid black;
+  border-bottom: none;
+  font-weight: bold;
+}
+
+/* onglet actif */
+.menu li.active a {
+  background: #7fbf9f;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+}
+
+/* contenu */
+.content {
+  padding: 20px;
+  border-top: 1px solid black;
+}
+
+/* ligne checkbox */
+.ligne {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 0;
+}
+
+/* inputs */
+input, select {
+  width: 90%;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 10px;
+  border: 1px solid black;
+}
+
+/* FIX checkbox */
+input[type="checkbox"] {
+  width: auto;
+  transform: scale(1.2);
+  cursor: pointer;
+}
+
+
+
+/* lien */
+.link {
+  text-align: center;
+  margin-top: 10px;
+}
+/* AUTOCOMPLETE */
+
+.autocomplete-container {
+  position: relative;
+  width: 90%;
+  margin: auto;
+}
+
+.autocomplete-list {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+
+  background: white;
+  border: 1px solid #ccc;
+  border-top: none;
+
+  list-style: none;
+  margin: 0;
+  padding: 0;
+
+  max-height: 200px;
+  overflow-y: auto;
+
+  z-index: 1000;
+
+  display: none;
+}
+
+.autocomplete-list li {
+  padding: 10px;
+  cursor: pointer;
+  border-bottom: 1px solid #eee;
+}
+
+.autocomplete-list li:hover {
+  background: #7fbf9f;
+  color: white;
+}
+/* BOUTONS CÔTE À CÔTE */
+.boutons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin: 20px 0;
+}
+
+.boutons a {
+  text-decoration: none;
+}
+
+/* Bouton RETOUR */
+.btn-retour {
+  padding: 15px 25px;
+  border-radius: 15px;
+  border: none;
+  background:#c0392b ;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  margin: 0;
+}
+
+.btn-retour:hover {
+  background: #2a4435;
+}
+
+/* Bouton CALCULER CO2 */
+.btn-calculer {
+  padding: 15px 25px;
+  border-radius: 15px;
+  border: none;
+  background: #3f5f4f;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  margin: 0;
+}
+
+.btn-calculer:hover {
+  background: #0e2e25;
+}
+
+/* ===================== */
+/* RESPONSIVE TABLETTE */
+/* ===================== */
+@media (max-width: 900px) {
+
+  .container {
+    width: 90%;
+    margin: 20px auto;
+  }
+
+  .menu {
+    flex-direction: column;
+  }
+
+  .menu li a {
+    border-bottom: 1px solid black;
+  }
+
+  input, select {
+    width: 100%;
+  }
+}
+
+/* ===================== */
+/* RESPONSIVE MOBILE */
+/* ===================== */
+@media (max-width: 600px) {
+
+  .container {
+    width: 95%;
+    margin: 10px auto;
+  }
+
+  .menu li a {
+    padding: 12px;
+    font-size: 14px;
+  }
+
+  .content {
+    padding: 15px;
+  }
+
+  .ligne {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  input, select {
+    width: 100%;
+  }
+
+  button {
+    width: 100%;
+    padding: 12px;
+  }
+
+  .autocomplete-container {
+    width: 100%;
+  }
+}

@@ -1,0 +1,59 @@
+body {
+  background-image: url("img3.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  font-family: 'Poppins', 'Segoe UI', Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* CENTRAGE GLOBAL */
+main {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* CONTENEUR MENU */
+main div {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: min(90%, 400px);
+}
+
+/* BOUTONS LIENS */
+a {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 16px;
+  border-radius: 14px;
+
+  background: #18534F;
+  color: white;
+
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 18px;
+
+  border: 2px solid #18534F;
+
+  transition: 0.25s;
+}
+
+/* HOVER */
+a:hover {
+  background: #7AA95C;
+  border-color: black;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+  a {
+    font-size: 16px;
+    padding: 14px;
+  }
+}

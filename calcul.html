@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style_itineraire.css">
+  <script src="script.js" defer></script>
+  <title>Calcul d'empreinte carbone</title>
+</head>
+
+<body>
+  <div class="container">
+    <header>
+      <nav>
+        <ul class="menu">
+          <li class="active"><a href="calcul.html">Distance parcourue</a></li>
+          <li><a href="itineraire.html">Itinéraire</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <div class="content">
+      <h1>Calculez l'empreinte carbone de vos trajets</h1>
+
+      <form>
+        <p>Entrez une distance :</p>
+        <input type="number" id="distance">
+
+        <div class="ligne">
+          <input type="checkbox" id="allerRetour" />
+          <label for="allerRetour">Aller / Retour</label>
+        </div>
+
+        <p>Entrez le nombre de jours :</p>
+        <input type="number" id="jour">
+
+        <p>Choix du transport :</p>
+        <select id="sect"></select>
+
+        <div class="boutons">
+           <button type="button" id="valider" class="btn-calculer">CALCULER CO2</button>
+          <a href="correspondance.html"><button type="button" class="btn-retour">RETOUR</button></a>
+         
+        </div>
+      </form>
+
+      <div class="link">
+        <a href="comparaison.html">→ Voir la comparaison</a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

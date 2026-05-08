@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="style_itineraire.css">
+  <title>Itinéraire</title>
+  <script src="itineraire.js" defer></script>
+</head>
+
+<body>
+  <div class="container">
+    <header>
+      <nav>
+        <ul class="menu">
+          <li><a href="calcul.html">Distance parcourue</a></li>
+          <li class="active"><a href="itineraire.html">Itinéraire</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <div class="content">
+      <h1>Itinéraire</h1>
+
+      <div style="position:relative">
+        <input type="text" id="depart" placeholder="Lieu de départ" />
+        <ul id="liste-depart" style="position:absolute;z-index:999;background:white;list-style:none;margin:0;padding:0;width:100%;border:1px solid #ccc;display:none;"></ul>
+      </div>
+
+      <div style="position:relative">
+        <input type="text" id="arrive" placeholder="Lieu d'arrivée" />
+        <ul id="liste-arrivee" style="position:absolute;z-index:999;background:white;list-style:none;margin:0;padding:0;width:100%;border:1px solid #ccc;display:none;"></ul>
+      </div>
+
+      <p id="distance"></p>
+
+      <div class="ligne">
+        <input type="checkbox" id="allerRetour" />
+        <label for="allerRetour">Aller / Retour</label>
+      </div>
+
+      <label>Nombre de trajets par semaine :</label>
+      <input type="number" id="frequence" placeholder="ex: 5" />
+
+      <p>Choix du transport :</p>
+      <select id="transport"></select>
+
+      <div class="boutons">
+        <button type="button" id="calculCO2" class="btn-calculer">CALCULER CO2</button>
+        <a href="correspondance.html"><button type="button" class="btn-retour">RETOUR</button></a>
+        
+      </div>
+
+      <p id="co2"></p>
+      <p id="resume"></p>
+
+      <div class="link">
+        <a href="comparaison.html">→ Voir la comparaison</a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
